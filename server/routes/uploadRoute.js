@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const multer = require('multer');
 const User = require('../models/User');
-
+    
 // Storage setup
 const storage = multer.diskStorage({
     destination: function (req, file, cb) {
@@ -14,7 +14,7 @@ const storage = multer.diskStorage({
 });
 
 const uploads = multer({ storage: storage }); // Multer middleware is configured to use the defined storage settings. This middleware will handle the parsing of multipart/form-data requests and manage the file uploads according to the specified storage configuration.
-
+// 
 // UPDATE PROFILE PICTURE
 router.put('/:id', uploads.single('picture'), async (req, res) => {
     try {
@@ -80,7 +80,7 @@ router.post('/' , uploads.single('picture'), async (req, res) => {
         }
 
         res.status(200).json({
-            message: "Picture updated successfully",
+            message: "Picture uploaded successfully",
             user
         });
 

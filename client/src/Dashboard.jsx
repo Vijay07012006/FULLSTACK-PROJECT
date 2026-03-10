@@ -14,7 +14,7 @@ const Dashboard = () => {
     } else {
       console.log('Logged in');
     }
-  }, []);
+  }, []);  
 
   const [file, setFile] = useState({ picture: "" });
 

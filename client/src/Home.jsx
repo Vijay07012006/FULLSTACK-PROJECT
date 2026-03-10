@@ -24,9 +24,9 @@ const Home = () => {
     const handleSubmit = async (e) => {
         e.preventDefault()
         // console.log(data)
-        if (mode == true) {
+        if (mode === true) {
             let res = await axios.put(`http://localhost:5000/api/user/${editID}`, data)
-            handlefetch();
+            handlefetch();  
             setData({
                 name: "",
                 email: "",
