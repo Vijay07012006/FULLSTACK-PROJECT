@@ -8,6 +8,4 @@ POST => server par data send karna ho
 PATCH => server par data already hai aur us data ko update karna ho tab use karte hai
 DELETE => server par data hai aur use delete karna hai
 
-t6tjX7j4Or7nj2WL   -> dbpassword
-
-mongodb+srv://yt:t6tjX7j4Or7nj2WL @yt-complete-backend.ldypvbv.mongodb.net/
+Use a locally configured MONGODB_URI environment variable. Never commit a database username, password or connection URI containing authentication. For Atlas create a dedicated app user and supply its current URI in your local environment or deployment secret store.
